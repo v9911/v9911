@@ -1,8 +1,9 @@
-name: Daily profile dashboard
+name: Daily profile dashboard and task focus
 
 on:
   schedule:
-    - cron: "23 22 * * *"
+    # 06:00 Spain in winter (05:00 UTC); GitHub cron is UTC, so summer time runs at 07:00 local.
+    - cron: "0 5 * * *"
   workflow_dispatch:
 
 permissions:
@@ -34,10 +35,13 @@ jobs:
       - name: Generate 30-day activity chart
         run: python scripts/profile_activity.py
 
-      - name: Commit daily dashboard refresh
+      - name: Select today's improvement focus from backlog
+        run: python scripts/daily_focus.py
+
+      - name: Commit dashboard refresh and daily focus
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/heartbeat.csv docs/commit-activity.svg
-          git commit -m "chore: daily profile dashboard heartbeat [skip ci]"
+          git add data/heartbeat.csv data/daily-focus.md docs/commit-activity.svg
+          git commit -m "chore: daily dashboard refresh and improvement focus [skip ci]"
           git push
