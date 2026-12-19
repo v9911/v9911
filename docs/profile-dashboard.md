@@ -20,10 +20,11 @@ External widgets render at view time. Their uptime, caching and displayed metric
 
 ## Daily automation
 
-GitHub Actions runs daily at 22:23 UTC and can also be started manually. Each successful run:
+GitHub Actions runs daily at 05:00 UTC (06:00 in Spain during winter; 07:00 during daylight-saving time) and can also be started manually. Each successful run:
 1. Appends a UTC date and event to `data/heartbeat.csv`.
-2. Regenerates the 30-day activity SVG.
-3. Commits both files, creating a daily automation heartbeat even when the chart itself is unchanged.
+2. Selects a rotating improvement focus from `ROADMAP-1000.md` and writes `data/daily-focus.md` using `scripts/daily_focus.py`.
+3. Regenerates the 30-day activity SVG.
+4. Commits the chart, heartbeat and daily focus log. This is a tracking commit: the workflow selects and records a task but does not implement software changes automatically.
 
 The local chart counts commits in this profile repository, not all contributions across the GitHub account. The external widgets provide account-wide stats.
 
