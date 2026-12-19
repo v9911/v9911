@@ -1,4 +1,4 @@
-name: Refresh profile dashboard
+name: Daily profile dashboard
 
 on:
   schedule:
@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  refresh-chart:
+  refresh-dashboard:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -26,17 +26,18 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Record daily heartbeat
+        run: |
+          mkdir -p data
+          date -u +"%Y-%m-%d,automated-profile-refresh" >> data/heartbeat.csv
+
       - name: Generate 30-day activity chart
         run: python scripts/profile_activity.py
 
-      - name: Commit chart when changed
+      - name: Commit daily dashboard refresh
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/commit-activity.svg
-          if git diff --cached --quiet; then
-            echo "Chart is unchanged; nothing to commit."
-            exit 0
-          fi
-          git commit -m "chore: refresh profile activity chart [skip ci]"
+          git add data/heartbeat.csv docs/commit-activity.svg
+          git commit -m "chore: daily profile dashboard heartbeat [skip ci]"
           git push
