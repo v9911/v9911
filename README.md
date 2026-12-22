@@ -140,7 +140,7 @@ This profile repository is an evolving engineering dashboard. It brings together
 
 ### Daily automation
 
-- **Schedule:** 05:00 UTC every day
+- **Schedule:** 05:13 UTC every day
 - **Refreshes:** commit chart, heartbeat log, and daily focus entry
 - **Manual run:** repository → **Actions** → **Daily profile dashboard** → **Run workflow**
 
