@@ -31,7 +31,12 @@ jobs:
       - name: Record daily heartbeat
         run: |
           mkdir -p data
-          date -u +"%Y-%m-%d,automated-profile-refresh" >> data/heartbeat.csv
+          today="$(date -u +%Y-%m-%d)"
+          if ! grep -q "^${today}," data/heartbeat.csv 2>/dev/null; then
+            echo "${today},automated-profile-refresh" >> data/heartbeat.csv
+          else
+            echo "Heartbeat already exists for ${today}; skipping duplicate."
+          fi
 
       - name: Generate 30-day activity chart
         run: |
