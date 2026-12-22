@@ -31,8 +31,11 @@ jobs:
       - name: Record daily heartbeat
         run: |
           mkdir -p data
+          if [ ! -s data/heartbeat.csv ]; then
+            printf 'date,event\n' > data/heartbeat.csv
+          fi
           today="$(date -u +%Y-%m-%d)"
-          if ! grep -q "^${today}," data/heartbeat.csv 2>/dev/null; then
+          if ! grep -q "^${today}," data/heartbeat.csv; then
             echo "${today},automated-profile-refresh" >> data/heartbeat.csv
           else
             echo "Heartbeat already exists for ${today}; skipping duplicate."
