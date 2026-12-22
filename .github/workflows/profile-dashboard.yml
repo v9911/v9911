@@ -2,8 +2,9 @@ name: Daily profile dashboard and task focus
 
 on:
   schedule:
-    # GitHub cron is UTC: 06:00 Spain in winter; 07:00 in summer.
-    - cron: "0 5 * * *"
+    # GitHub cron is UTC: 06:13 Spain in winter; 07:13 in summer.
+    # Avoid the exact top of the hour to reduce schedule queue contention.
+    - cron: "13 5 * * *"
   workflow_dispatch:
 
 permissions:
@@ -49,8 +50,12 @@ jobs:
 
       - name: Commit dashboard refresh and daily focus
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Vasily Nepomnyu"
+          git config user.email "d.99118@gmail.com"
           git add README.md data/heartbeat.csv data/daily-focus.md docs/commit-activity.svg
+          if git diff --cached --quiet; then
+            echo "No dashboard changes to commit."
+            exit 0
+          fi
           git commit -m "chore: daily dashboard refresh and improvement focus [skip ci]"
-          git push
+          git push origin HEAD:main
