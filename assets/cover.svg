@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080c13"/><stop offset=".55" stop-color="#172131"/><stop offset="1" stop-color="#30303a"/></linearGradient><radialGradient id="glow"><stop stop-color="#f59e0b" stop-opacity=".38"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="340" rx="28" fill="url(#bg)"/><ellipse cx="980" cy="30" rx="380" ry="260" fill="url(#glow)"/>
+<g fill="none" stroke="#fff" stroke-opacity=".08"><path d="M720 0v340M820 0v340M920 0v340M1020 0v340M1120 0v340M700 70h500M700 170h500M700 270h500"/></g>
+<rect x="72" y="70" width="7" height="180" rx="3.5" fill="#f59e0b"/><text x="110" y="132" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="7" fill="#fbbf24">SOFTWARE ENGINEERING / 2026</text><text x="105" y="218" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="86" font-weight="800" letter-spacing="-5" fill="#f3f6fb">v9911 <tspan fill="#f59e0b">/ BUILD</tspan></text><text x="112" y="267" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" letter-spacing="2" fill="#aab6c8">FULL STACK · BACKEND · SYSTEMS · CONTINUOUS LEARNING</text>
+<g transform="translate(1010 100)" fill="none" stroke="#fbbf24" stroke-opacity=".55"><rect width="100" height="100" rx="22" stroke-width="2"/><path d="M22 30h14l13 39 13-39h14L55 78H42z" stroke-width="2.5"/><path d="M70 30h12v48H70z" stroke-width="2.5"/></g>
+</svg>
