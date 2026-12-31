@@ -1,7 +1,7 @@
 <!-- v9911 · engineering profile -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:070b12,35:111827,68:263044,100:fb923c&text=v9911&fontColor=fff7ed&fontSize=82&fontAlignY=36&desc=ENGINEERING%20%7C%20BUILDING%20%7C%20CONTINUOUS%20GROWTH&descAlignY=61&descSize=15" width="100%" alt="v9911 — software engineering profile banner" />
+<img src="assets/cover.svg" width="100%" alt="v9911 — software engineering, full-stack, backend, systems, and continuous learning" />
 
 ### Software engineer · Full-stack developer · Curious builder
 
@@ -11,7 +11,7 @@
 [![Focus](https://img.shields.io/badge/FOCUS-Full--Stack%20%26%20Backend-fb923c?style=for-the-badge)](https://github.com/v9911?tab=repositories)
 [![Dashboard](https://img.shields.io/badge/DASHBOARD-Daily%20Refresh-1f2937?style=for-the-badge&logo=githubactions&logoColor=fbbf24)](#activity-dashboard)
 
-[Projects](https://github.com/v9911?tab=repositories) · [Contribution overview](https://github.com/v9911?tab=overview) · [1,000-step improvement roadmap](ROADMAP-1000.md)
+[Portfolio preview](https://v9911.github.io/v9911/) · [Projects](https://github.com/v9911?tab=repositories) · [Contribution overview](https://github.com/v9911?tab=overview) · [1,000-step improvement roadmap](ROADMAP-1000.md)
 
 </div>
 
@@ -103,7 +103,7 @@ A private workspace for project briefs, technical research, roadmaps, reusable s
 
 > These repositories are in different stages of development. Their READMEs distinguish project direction from functionality already implemented.
 
-## 📊 Activity dashboard
+## 🌐 Portfolio preview\n\nA standalone responsive portfolio is available through [GitHub Pages](https://v9911.github.io/v9911/). It shares the profile’s graphite-and-amber visual direction, project cards, technology overview, and activity chart. The page is built with semantic HTML, a separate CSS file, responsive layouts, visible keyboard focus, and reduced-motion support.\n\n## 📊 Activity dashboard
 
 <div align="center">
 
