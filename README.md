@@ -103,7 +103,7 @@ A private workspace for project briefs, technical research, roadmaps, reusable s
 
 > These repositories are in different stages of development. Their READMEs distinguish project direction from functionality already implemented.
 
-## 🌐 Portfolio preview\n\nA standalone responsive portfolio is available through [GitHub Pages](https://v9911.github.io/v9911/). It shares the profile’s graphite-and-amber visual direction, project cards, technology overview, and activity chart. The page is built with semantic HTML, a separate CSS file, responsive layouts, visible keyboard focus, and reduced-motion support.\n\n## 📊 Activity dashboard
+## 🌐 Portfolio preview\n\nA standalone responsive portfolio is available through [GitHub Pages](https://v9911.github.io/v9911/). It shares the profile’s graphite-and-amber visual direction, project cards, technology overview, and activity chart. The page is built with semantic HTML, a separate CSS file, responsive layouts, visible keyboard focus, and reduced-motion support. See [Pages deployment and accessibility notes](docs/portfolio-site.md).\n\n## 📊 Activity dashboard
 
 <div align="center">
 
